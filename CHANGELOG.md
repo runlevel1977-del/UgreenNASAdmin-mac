@@ -1,5 +1,21 @@
 # Changelog — Ugreen NAS Admin
 
+## 23.8.90 — 2026-12-01
+
+Installer: `UgreenNASAdmin_setup_23.8.90.pkg` (macOS). Die App kommt in den Ordner Programme. Eine vorhandene Kopie auf dem Schreibtisch wird ersetzt.
+
+### Deutsch
+
+- **Dateitypen beim Kopieren eines Ordners:** Sobald ein Ordner dabei ist, fragt die App nach Endungen. `fits, fit` überträgt nur diese Dateien, auch als `FITS` oder `FIT`. Leer lassen und **OK** nimmt alle Dateien. **Abbrechen** stoppt den Vorgang. Es zählt die Endung hinter dem letzten Punkt, also `bild.fits` und nicht `bild.fits.jpg`. Danach steht in der Rückfrage, wie viele Dateien passen und wie viele ausgelassen werden. Ausgelassene Dateien bleiben liegen und werden am Ziel nicht gelöscht. Einzeln markierte Dateien gehen trotzdem mit.
+- **Wo die Frage kommt:** Upload eines Ordners, Mac → NAS, NAS → Mac, **Kopieren nach…** auf dem NAS, und ein Ordner-Transfer unter **NAS ↔ NAS** in beide Richtungen. **Verschieben nach…** fragt nicht, damit kein Ordner nur zur Hälfte weg ist.
+- **Was Pro kann:** Die Seite beschreibt jetzt auch **Schutz** (versionierte Sicherung, USV, Zustand vor einem UGOS-Update, SMART-Verlauf, virtuelle Maschinen, Snapshot-Speicher) und den **Stabilitätstest** (nur CPU, nur RAM oder beides, ein Balken pro Prozessorkern, ein Balken für die RAM-Belegung). Schrift und Bezeichnungen sind die der Mac-Fassung: Schlüsselbund und Finder.
+
+### English
+
+- **File types when copying a folder:** When a folder is part of the transfer, the app asks for extensions. `fits, fit` transfers only those files, including `FITS` or `FIT`. Leave the field empty and press **OK** to take every file. **Cancel** stops the transfer. The part after the last dot counts, so `image.fits` matches and `image.fits.jpg` does not. The confirmation then shows how many files match and how many are skipped. Skipped files stay where they are and are not deleted at the destination. Files selected one by one are still included.
+- **Where the question appears:** Upload folder, Mac → NAS, NAS → Mac, **Copy to…** on the NAS, and a folder transfer on **NAS ↔ NAS** in either direction. **Move to…** does not ask, so a folder is never left half-moved.
+- **What Pro can do:** The page now also describes **Care** (versioned backup, UPS, a state saved before a UGOS update, SMART history, virtual machines, snapshot space) and the **stability test** (CPU only, RAM only, or both, one bar per CPU core, and one bar for RAM use). Wording matches the Mac edition: Keychain and Finder.
+
 ## 23.8.89 — 2026-11-21
 
 Installer: `UgreenNASAdmin_setup_23.8.89.pkg` (macOS). Die App kommt in den Ordner Programme. Eine vorhandene Kopie auf dem Schreibtisch wird ersetzt.

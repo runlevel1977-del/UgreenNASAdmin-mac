@@ -27,6 +27,14 @@ The green **Code → Download ZIP** button downloads this README and the changel
 - **Transfer Hub / Wake & Sync (UGOS):** Install/config offers up to **three** folder grants (required + optional 2/3, any volume). Folder picker includes **Home** (`/home/…/Photos`) without an SMB share; only `@…` system folders stay hidden. Transfer Hub **0.6.40** keeps every local route inside the selected volume when a profile is saved and again before `rsync` (symlink escapes rejected). Wake & Sync **0.1.50**. Security Hub **0.1.22** shows New and Confirm on first launch and renders login names as text. Bug reports: Technical Support on the app page, or `runlevel1977@posteo.de`.
 - **Deutsch:** Transfer Hub **0.6.40** hält jede lokale Route beim Speichern und vor `rsync` im gewählten Volume (auch nach Symlinks). Wake & Sync **0.1.50** — bis zu drei Ordner bei Installation/Config; Login-Setup mit Neu + Bestätigen. Security Hub **0.1.22** zeigt beim ersten Passwort Neu und Bestätigen, Anmeldenamen als Text. Details in [`CHANGELOG.md`](CHANGELOG.md).
 
+### What's new in v23.8.90
+
+- **Folder copy filter:** when a folder is copied, type extensions such as `fits, fit`. An empty field still copies every file. Case does not matter. The part after the last dot counts. Skipped files stay in place and are not deleted. Files picked one by one are always included. **Move** does not ask.
+- **Where it asks:** upload folder, Mac → NAS, NAS → Mac, **Copy to…** on the NAS, and folder transfers on **NAS ↔ NAS** in either direction.
+- **What Pro can do:** the page now describes Care and the stability test, with one bar per CPU core and one bar for RAM use. Wording is the Mac edition: Keychain and Finder.
+- **Deutsch:** Beim Kopieren eines Ordners Endungen eintippen. Leer lässt alle Dateien. Ausgelassene Dateien bleiben liegen. Verschieben fragt nicht. Dieselbe Frage gilt für den Ordner-Upload, Mac ↔ NAS und NAS ↔ NAS. **Was Pro kann** beschreibt Schutz und den Stabilitätstest.
+- **Installer:** `UgreenNASAdmin_setup_23.8.90.pkg`. Eine vorhandene App auf dem Schreibtisch wird ersetzt.
+
 ### What's new in v23.8.89
 
 - **NAS ↔ NAS on the Mac:** **Scan shares** lists the second NAS through the UGREEN, using the host saved for that NAS (the direct link, for example 10.0.0.1). Copy and delete use the same path. The UGREEN needs `smbclient`.
@@ -192,7 +200,7 @@ The green **Code → Download ZIP** button downloads this README and the changel
 - **Settings SSH workflow:** create SSH key pair and install public key to UGREEN or second NAS/QNAP directly from the app. **TOFU host keys** (`ssh_known_hosts.json`) — first connect trusts the key; later changes are rejected (Settings → **Forget SSH host key**).
 - **Health improvements:** Scheduler inventory and expanded UGOS/service visibility.
 - **Updated screenshots:** `images/` now reflects the newest app state (latest captures provided by the maintainer).
-- **Version** **23.8.89** — see full details in [`CHANGELOG.md`](CHANGELOG.md).
+- **Version** **23.8.90** — see full details in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Repository layout
 
