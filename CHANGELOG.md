@@ -1,5 +1,29 @@
 # Changelog — Ugreen NAS Admin
 
+## 23.8.91 — 2026-12-04
+
+Installer: `UgreenNASAdmin_setup_23.8.91.pkg` (macOS). Die App kommt in den Ordner Programme. Eine vorhandene Kopie auf dem Schreibtisch wird ersetzt.
+
+### Deutsch
+
+- **Löschen:** Volumes wie `/volume1` und Systemordner auf dem NAS lassen sich nicht mehr mit einem Klick entfernen. Auf dem Mac gehen Dateien in den Papierkorb. `/`, der Benutzerordner und die Systemordner sind gesperrt.
+- **Rechte:** `chmod` und `chown` gelten nur noch unter einer Freigabe, nicht auf `/` oder `/etc`.
+- **Upload:** Ein erneuter Versuch löscht eine schon vorhandene Datei auf dem NAS nicht mehr. Abbrechen räumt fertige Uploads nicht weg.
+- **NAS ↔ NAS:** Dateinamen mit Anführungszeichen oder Semikolon gehen nicht mehr in den SMB-Befehl.
+- **Planung und Netz:** Die Cron-Datei wird nur zurückgeschrieben, wenn das Lesen geklappt hat. Eine Änderung der Netzadresse läuft weiter, wenn SSH dabei abreißt.
+- **Schlüsselbund:** Die Zugangsdaten sind nicht mehr für jedes Programm auf dem Mac lesbar.
+- **Get Pro:** Neben **Was Pro kann** steht der Link zur Pro-Seite auf GitHub.
+
+### English
+
+- **Delete:** Volume roots such as `/volume1` and NAS system folders can no longer be removed with one click. On the Mac, files go to the Trash. `/`, the home folder, and system folders are blocked.
+- **Permissions:** `chmod` and `chown` apply only inside a share, not to `/` or `/etc`.
+- **Upload:** A retry no longer deletes a file that was already on the NAS. Cancelling does not remove finished uploads.
+- **NAS ↔ NAS:** File names with quotes or semicolons are rejected before they reach the SMB command.
+- **Schedule and network:** The cron file is written back only after a successful read. A network-address change keeps running if SSH drops.
+- **Keychain:** Stored credentials are no longer readable by every program on the Mac.
+- **Get Pro:** Next to **What Pro can do** is the link to the Pro page on GitHub.
+
 ## 23.8.90 — 2026-12-01
 
 Installer: `UgreenNASAdmin_setup_23.8.90.pkg` (macOS). Die App kommt in den Ordner Programme. Eine vorhandene Kopie auf dem Schreibtisch wird ersetzt.
