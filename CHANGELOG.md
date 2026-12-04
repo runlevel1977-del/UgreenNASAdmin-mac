@@ -1,5 +1,39 @@
 # Changelog — Ugreen NAS Admin
 
+## 23.8.92 — 2026-12-04
+
+Installer: `UgreenNASAdmin_setup_23.8.92.pkg` (macOS). Die App kommt in den Ordner Programme. Eine Kopie auf dem Schreibtisch bleibt liegen. Der Finder zeigt die Version.
+
+### Deutsch
+
+- **sudo:** Das SSH-Passwort geht an sudo und nicht in den Befehl. Das gilt auch, wenn das NAS kein Passwort mehr abfragt.
+- **Download:** Bricht die Übertragung ab oder hängt sie zwei Minuten ohne Daten, bleibt die schon vorhandene Datei auf dem Mac liegen. Es bleibt nur eine unfertige Zwischen-Datei, die wieder entfernt wird.
+- **Upload:** Eine neue Datei auf der Freigabe ist für die anderen Benutzer lesbar. Eine Datei, die schon da war, behält ihre Rechte.
+- **Einstellungen:** Bot-Token und SMTP-Passwort werden nur noch auf das NAS kopiert, wenn wirklich eine Skript-Benachrichtigung eingetragen ist. Das Speichern wartet dabei nicht auf die Übertragung.
+- **Plattenabbild:** Lesen und Zurückschreiben laufen mit sudo. Fehlt auf dem Mac der freie Speicher, startet der Export nicht. Ein Schnappschuss meldet Erfolg nur, wenn der Befehl auf dem NAS geklappt hat.
+- **Webcam-Plan:** Die RTSP-Adresse mit dem Passwort steht in einer Datei, die nur root lesen kann. In der Cron-Datei steht nur noch der Aufruf.
+- **Docker:** Ein Skript-Container bindet nur `/volume1` ein. Ein fehlendes `/volume2` wird nicht mehr auf der Systemplatte angelegt. Ein Ordner, den Docker schon vorfindet, wird nicht auf `755` gesetzt. In der Container-Liste bleibt der Image-Name vollständig, auch wenn darin ein `|` steht.
+- **USB:** Auswerfen hängt das Laufwerk nicht mehr still im Hintergrund aus. Pfade unter `/mnt/@usb` gelten als Datenpfad und nicht als Systemordner.
+- **Dateien:** Ein Dateiname, der „password for“ enthält, verschwindet nicht mehr aus der Liste.
+- **Mac:** Rechtsklick und ctrl-Klick öffnen das Menü in Dateien, NAS ↔ NAS und Anmeldungen. Befehl-A markiert alles, Befehl-S speichert das Skript. Das Handbuch zeigt das Kapitel als Text. Die Update-Datei landet im Ordner Downloads, nicht bei den Bildschirmfotos. Die App startet unter der Menüleiste und über dem Dock. Beim ersten Netzwerkzugriff sagt macOS, wofür die Verbindung da ist.
+- **Texte:** Kroatisch, Französisch, Spanisch, Italienisch, Polnisch, Russisch, Türkisch, Koreanisch und Chinesisch sagen Schlüsselbund. Sie sagen nicht mehr, das Passwort liege im Klartext neben der EXE.
+- **Installer:** Die Fassung in Programme wird aktualisiert. Eine Testkopie auf dem Schreibtisch oder in `~/Applications` wird nicht mehr gelöscht und ersetzt. Ein Alias auf die App zeigt danach auf Programme.
+
+### English
+
+- **sudo:** The SSH password goes to sudo and not into the command, including when the NAS no longer asks for a password.
+- **Download:** If a transfer is cancelled or stalls for two minutes without data, the file already on the Mac stays. Only the unfinished temporary file is removed.
+- **Upload:** A new file on a share is readable by the other users. A file that was already there keeps its mode.
+- **Settings:** The bot token and the SMTP password are copied to the NAS only when a script notification is actually configured. Saving does not wait for that copy.
+- **Disk image:** Read and write-back use sudo. The export does not start when the Mac does not have enough free space. A snapshot reports success only when the command on the NAS succeeded.
+- **Webcam schedule:** The RTSP address, including its password, is stored in a file only root can read. The cron file only contains the call.
+- **Docker:** A script container mounts `/volume1` only. A missing `/volume2` is no longer created on the system disk. A directory Docker already finds is not changed to mode `755`. In the container list the image name stays complete, even when it contains a `|`.
+- **USB:** Eject no longer detaches the drive quietly in the background. Paths under `/mnt/@usb` count as data, not as a system folder.
+- **Files:** A file whose name contains “password for” stays in the listing.
+- **Mac:** Right-click and control-click open the menu in Files, NAS ↔ NAS, and Login Track. Command-A selects all, Command-S saves the script. The handbook shows the chapter as text. The update file goes to Downloads, not to the screenshot folder. The window starts below the menu bar and above the Dock. The first local-network prompt says what the connection is for.
+- **Text:** Croatian, French, Spanish, Italian, Polish, Russian, Turkish, Korean, and Chinese say Keychain. They no longer say the password is stored in plaintext next to the EXE.
+- **Installer:** The copy in /Applications is updated. A test copy on the Desktop or in `~/Applications` is no longer deleted and replaced. An alias to the app then points at /Applications.
+
 ## 23.8.91 — 2026-12-04
 
 Installer: `UgreenNASAdmin_setup_23.8.91.pkg` (macOS). Die App kommt in den Ordner Programme. Eine vorhandene Kopie auf dem Schreibtisch wird ersetzt.

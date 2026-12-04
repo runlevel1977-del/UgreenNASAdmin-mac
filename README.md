@@ -27,6 +27,18 @@ The green **Code → Download ZIP** button downloads this README and the changel
 - **Transfer Hub / Wake & Sync (UGOS):** Install/config offers up to **three** folder grants (required + optional 2/3, any volume). Folder picker includes **Home** (`/home/…/Photos`) without an SMB share; only `@…` system folders stay hidden. Transfer Hub **0.6.40** keeps every local route inside the selected volume when a profile is saved and again before `rsync` (symlink escapes rejected). Wake & Sync **0.1.50**. Security Hub **0.1.22** shows New and Confirm on first launch and renders login names as text. Bug reports: Technical Support on the app page, or `runlevel1977@posteo.de`.
 - **Deutsch:** Transfer Hub **0.6.40** hält jede lokale Route beim Speichern und vor `rsync` im gewählten Volume (auch nach Symlinks). Wake & Sync **0.1.50** — bis zu drei Ordner bei Installation/Config; Login-Setup mit Neu + Bestätigen. Security Hub **0.1.22** zeigt beim ersten Passwort Neu und Bestätigen, Anmeldenamen als Text. Details in [`CHANGELOG.md`](CHANGELOG.md).
 
+### What's new in v23.8.92
+
+- **sudo:** The SSH password stays with sudo, including when the NAS no longer asks for one.
+- **Downloads:** A cancelled or stalled transfer leaves the file already on the Mac in place.
+- **Shares:** New uploads are readable by the other users. An existing file keeps its mode. Bot token and SMTP password go to the NAS only when a script notification exists.
+- **Disk images and snapshots:** Read and write-back use sudo, and the export waits for enough free space. A snapshot reports success only after the NAS command succeeds.
+- **Webcam:** The RTSP address stays in a root-only file. Cron only stores the call.
+- **Docker and USB:** Script containers mount `/volume1` only, so a missing `/volume2` is not created on the system disk. Eject no longer detaches a USB drive in the background. `/mnt/@usb` counts as data.
+- **Mac:** Right-click, Command-A, and Command-S work. The handbook shows the chapter as text. Updates go to Downloads. Finder shows **23.8.92**. The window starts below the menu bar. The other languages say Keychain.
+- **Installer:** `UgreenNASAdmin_setup_23.8.92.pkg` updates the app in /Applications. A copy on the Desktop is left as it is.
+- **Deutsch:** Passwort bleibt bei sudo. Abgebrochene Downloads ersetzen nichts. Neue Dateien auf der Freigabe sind lesbar. Die Webcam-Adresse liegt nicht mehr in der Cron-Datei. Rechtsklick, Befehl-A und Befehl-S gehen. Der Finder zeigt die Version. Eine Testkopie auf dem Schreibtisch bleibt liegen.
+
 ### What's new in v23.8.91
 
 - **Delete:** NAS volume roots and system folders are blocked. On the Mac, deleted files go to the Trash. `/`, the home folder, and system folders are blocked.
@@ -208,7 +220,7 @@ The green **Code → Download ZIP** button downloads this README and the changel
 - **Settings SSH workflow:** create SSH key pair and install public key to UGREEN or second NAS/QNAP directly from the app. **TOFU host keys** (`ssh_known_hosts.json`) — first connect trusts the key; later changes are rejected (Settings → **Forget SSH host key**).
 - **Health improvements:** Scheduler inventory and expanded UGOS/service visibility.
 - **Updated screenshots:** `images/` now reflects the newest app state (latest captures provided by the maintainer).
-- **Version** **23.8.91** — see full details in [`CHANGELOG.md`](CHANGELOG.md).
+- **Version** **23.8.92** — see full details in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Repository layout
 
