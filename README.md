@@ -27,6 +27,15 @@ The green **Code → Download ZIP** button downloads this README and the changel
 - **Transfer Hub / Wake & Sync (UGOS):** Install/config offers up to **three** folder grants (required + optional 2/3, any volume). Folder picker includes **Home** (`/home/…/Photos`) without an SMB share; only `@…` system folders stay hidden. Transfer Hub **0.6.40** keeps every local route inside the selected volume when a profile is saved and again before `rsync` (symlink escapes rejected). Wake & Sync **0.1.50**. Security Hub **0.1.22** shows New and Confirm on first launch and renders login names as text. Bug reports: Technical Support on the app page, or `runlevel1977@posteo.de`.
 - **Deutsch:** Transfer Hub **0.6.40** hält jede lokale Route beim Speichern und vor `rsync` im gewählten Volume (auch nach Symlinks). Wake & Sync **0.1.50** — bis zu drei Ordner bei Installation/Config; Login-Setup mit Neu + Bestätigen. Security Hub **0.1.22** zeigt beim ersten Passwort Neu und Bestätigen, Anmeldenamen als Text. Details in [`CHANGELOG.md`](CHANGELOG.md).
 
+### What's new in v23.8.93
+
+- **Schedules:** Backup and power schedules are written only after a successful load from the NAS. A language or theme change does not wipe them. A failed SSH read no longer overwrites cron.
+- **Safety:** A failed sudo no longer shows the SSH password. NAS ↔ NAS delete stays under a volume, Home, or an external drive. Downloads stay in the chosen folder, and cancel does not replace the existing file.
+- **RAID and backup:** A failed drive (`[U_]`) raises the alarm. Backup archives stay restricted, and a tar warning does not discard an archive that still verifies.
+- **Docker and files:** Docker start reports success only when the command finished. Stop all containers shows errors. Names with leading or trailing spaces stay intact.
+- **Deutsch:** Pläne werden nicht mehr leer überschrieben. Das SSH-Passwort erscheint nicht im Fehlerdialog. Löschen bleibt unter Volume, Home oder externem Laufwerk. Ein ausgefallenes RAID-Laufwerk löst Alarm aus.
+- **Installer:** `UgreenNASAdmin_setup_23.8.93.pkg`.
+
 ### What's new in v23.8.92
 
 - **sudo:** The SSH password stays with sudo, including when the NAS no longer asks for one.
@@ -220,7 +229,7 @@ The green **Code → Download ZIP** button downloads this README and the changel
 - **Settings SSH workflow:** create SSH key pair and install public key to UGREEN or second NAS/QNAP directly from the app. **TOFU host keys** (`ssh_known_hosts.json`) — first connect trusts the key; later changes are rejected (Settings → **Forget SSH host key**).
 - **Health improvements:** Scheduler inventory and expanded UGOS/service visibility.
 - **Updated screenshots:** `images/` now reflects the newest app state (latest captures provided by the maintainer).
-- **Version** **23.8.92** — see full details in [`CHANGELOG.md`](CHANGELOG.md).
+- **Version** **23.8.93** — see full details in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Repository layout
 

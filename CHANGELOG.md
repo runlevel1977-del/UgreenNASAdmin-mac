@@ -1,5 +1,33 @@
 # Changelog — Ugreen NAS Admin
 
+## 23.8.93 — 2026-12-08
+
+Installer: `UgreenNASAdmin_setup_23.8.93.pkg` (macOS). Die App kommt in den Ordner Programme. Eine Kopie auf dem Schreibtisch bleibt liegen. Der Finder zeigt die Version.
+
+### Deutsch
+
+- **Pläne:** Backup- und Ein-/Ausschaltpläne werden erst geschrieben, wenn sie vom NAS geladen wurden. Ein Sprach- oder Theme-Wechsel löscht die Zeitpläne nicht. Cron wird bei einem SSH-Fehler nicht mit dem Fehlertext überschrieben. Eigene Werte wie `*/5` bleiben tippbar.
+- **sudo:** Ein fehlgeschlagenes sudo zeigt das SSH-Passwort nicht im Fehlerdialog.
+- **RAID:** Ein ausgefallenes Laufwerk (`[U_]`) löst Alarm, Telegram-Meldung und Tagesbericht aus.
+- **Sicherung:** Archive sind nur für root und die Volume-Gruppe lesbar. Eine tar-Warnung „Datei hat sich geändert“ verwirft ein Archiv nicht, wenn es sich prüfen lässt. „Als root speichern“ behält vorhandene Dateirechte.
+- **Löschen und Kopieren:** Im NAS↔NAS-Tab nur unter Volume, Home oder externem Laufwerk, nicht auf `/` oder Systemordnern. Downloads bleiben im gewählten Ordner. Abbruch ersetzt die vorhandene Datei nicht. Lange Kopien brechen nicht mehr bei 8 MB Ausgabe ab.
+- **Dateien:** Namen mit Leerzeichen am Anfang oder Ende bleiben erhalten. Aufklappen erzeugt keine doppelten Einträge.
+- **Skripte und Docker:** Das Skript-Backup schreibt Unix-Zeilenenden und überspringt SSH-Fehlertexte. Docker-Start meldet Erfolg nur, wenn der Befehl durchgelaufen ist. Compose-Dateien mit Passwörtern liegen mit Rechten `600` und werden danach gelöscht. „Alle Container stoppen“ nimmt nur echte Container und zeigt Fehler.
+- **Oberfläche:** Dashboard, Lüfter- und Kameravorschau starten nicht mehrfach parallel. Login-Track räumt alte Fehler nach einem guten Poll weg und läuft nach einem schnellen Tabwechsel weiter. Leere Volumes gelten nicht als voll. Ein nicht verbundenes LAN-Kabel erzeugt keine 0-Mbit-Warnung.
+- **Texte:** Über-Text, Passwort-Checkbox und die SSH-Schlüssel-Dialoge sind in den Fremdsprachen übersetzt. Paperless bekommt das Datenbank-Passwort, Portainer nimmt Port 9444.
+
+### English
+
+- **Schedules:** Backup and power schedules are written only after they were loaded from the NAS. A language or theme change does not wipe them. A failed SSH read no longer overwrites cron with the error text. Custom values such as `*/5` stay editable.
+- **sudo:** A failed sudo no longer shows the SSH password in the error dialog.
+- **RAID:** A failed drive (`[U_]`) raises the alarm, the Telegram message, and the daily report.
+- **Backup:** Archives are readable only by root and the volume group. A tar warning that a file changed does not discard an archive that still verifies. Save as root keeps existing file modes.
+- **Delete and copy:** NAS ↔ NAS delete stays under a volume, Home, or an external drive, not on `/` or system folders. Downloads stay in the chosen folder. Cancel does not replace the existing file. Long copies no longer stop at 8 MB of output.
+- **Files:** Names with leading or trailing spaces stay intact. Expanding a folder no longer creates duplicate rows.
+- **Scripts and Docker:** Script backup writes Unix line endings and skips SSH error text. Docker start reports success only when the command finished. Compose files that contain passwords are created mode `600` and removed afterwards. Stop all containers uses real container ids and shows errors.
+- **Interface:** Dashboard, fan preview, and camera preview no longer start twice in parallel. Login Track clears old errors after a good poll and keeps running after a fast tab switch. Empty volumes are not treated as full. An unplugged LAN cable does not raise a 0 Mbit warning.
+- **Text:** About, the password checkbox, and the SSH key dialogs are translated. Paperless receives the database password, and Portainer uses port 9444.
+
 ## 23.8.92 — 2026-12-04
 
 Installer: `UgreenNASAdmin_setup_23.8.92.pkg` (macOS). Die App kommt in den Ordner Programme. Eine Kopie auf dem Schreibtisch bleibt liegen. Der Finder zeigt die Version.
