@@ -1,5 +1,23 @@
 # Changelog — Ugreen NAS Admin
 
+## 23.8.94 — 2026-12-20
+
+Installer: `UgreenNASAdmin_setup_23.8.94.pkg` (macOS). Die App kommt in den Ordner Programme. Eine Kopie auf dem Schreibtisch bleibt liegen. Der Finder zeigt die Version.
+
+### Deutsch
+
+- **Netzwerkkarte:** Beim Start öffnet sich die Netzwerkkarte als erster Tab. Geräte lassen sich setzen, verschieben und mit Kabeln verbinden. Der Geräte-Scan bleibt im Tab Geräte. Passwörter und Geräteseiten gehören nicht zur Karte.
+- **Gerät hinzufügen:** Die Knöpfe im Dialog sind auf dem Mac lesbar. Die Beschriftung steht nicht mehr weiß auf der hellen Systemfläche.
+- **Netzwerkkarte:** Die Geräte stehen mittig in der Kartenfläche, im Fenster und maximiert.
+- **Netzwerkkarte:** Eine beschädigte Kartendatei verhindert den Start nicht mehr und wird vor dem Überschreiben gesichert. Löschen eines Kabels fragt nach. Ein fehlgeschlagenes Speichern wird gemeldet. Bildsuche und eigenes Bild überschreiben das gespeicherte Symbol erst beim Speichern.
+
+### English
+
+- **Network map:** The app opens on the network map as the first tab. Devices can be placed, moved, and connected with cables. The device scan stays on the Devices tab. Passwords and device pages are not part of the map.
+- **Add device:** The dialog buttons are readable on the Mac. The labels are no longer white on the light system button.
+- **Network map:** Devices stay centered in the map area, both in a window and when maximized.
+- **Network map:** A damaged map file no longer blocks startup and is backed up before it can be overwritten. Deleting a cable asks first. A failed save is reported. Image search and a custom image replace the stored symbol only when the device is saved.
+
 ## 23.8.93 — 2026-12-08
 
 Installer: `UgreenNASAdmin_setup_23.8.93.pkg` (macOS). Die App kommt in den Ordner Programme. Eine Kopie auf dem Schreibtisch bleibt liegen. Der Finder zeigt die Version.
